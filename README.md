@@ -65,15 +65,19 @@ flutter build apk --release
 APK akan berada di `build/app/outputs/flutter-apk/app-release.apk`.
 
 ## Screenshot aplikasi
-Tambahkan minimal empat screenshot aktual setelah menjalankan aplikasi ke folder `screenshots/`, lalu tampilkan di bawah ini:
+Berikut tampilan aktual aplikasi APK Donor Darah di perangkat Android:
 
-| Dashboard | Data Pendonor |
+| Dashboard / Beranda | Data Pendonor |
 |---|---|
-| `screenshots/dashboard.png` | `screenshots/pendonor.png` |
+| <img src="screenshots/dashboard.jpg" alt="Dashboard / Beranda" width="260" /> | <img src="screenshots/pendonor.jpg" alt="Data Pendonor" width="260" /> |
 
-| Cek Kelayakan | Cari Pendonor |
+| Detail Pendonor | Cek Kelayakan |
 |---|---|
-| `screenshots/kelayakan.png` | `screenshots/pencarian.png` |
+| <img src="screenshots/detail_pendonor.jpg" alt="Detail Pendonor" width="260" /> | <img src="screenshots/kelayakan.jpg" alt="Cek Kelayakan" width="260" /> |
+
+| Pilih Pendonor (Kelayakan) | Cari Pendonor |
+|---|---|
+| <img src="screenshots/kelayakan_dropdown.jpg" alt="Pilih Pendonor (Kelayakan)" width="260" /> | <img src="screenshots/pencarian.jpg" alt="Cari Pendonor" width="260" /> |
 
 ## Unit test
 Unit test mencakup contoh kasus dari instruksi UAS dan tambahan pengujian interval donor serta tanggal donor berikutnya. Jalankan dengan `flutter test`.
